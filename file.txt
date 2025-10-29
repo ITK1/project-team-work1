@@ -1,0 +1,31 @@
+blog-project
+├─ app
+│ ├─ Core
+│ │ ├─ Database.php
+│ │ ├─ Controller.php
+│ │ └─ Model.php
+│ ├─ Controllers
+│ │ ├─ HomeController.php
+│ │ └─ AdminController.php
+│ ├─ Models
+│ │ └─ Post.php
+│ ├─ Helpers
+│ │ └─ Utils.php
+│ └─ config.php
+├─ public
+│ ├─ index.php
+│ ├─ .htaccess
+│ └─ uploads (ghi file ảnh)
+├─ views
+│ ├─ layouts
+│ │ ├─ header.php
+│ │ └─ footer.php
+│ ├─ home.php
+│ ├─ post.php
+│ └─ admin
+│ ├─ login.php
+│ ├─ dashboard.php
+│ └─ post_form.php
+├─ sql
+│ └─ schema.sql
+└─ README.md
